@@ -6,7 +6,7 @@
 
   // Détection de valeur dans les champs de saisie
   document.querySelectorAll('.input100').forEach(function (input) {
-    input.addEventListener('blur', function () {
+    input.addEventListener('blur', function (this: HTMLInputElement) {
       // On vérifie si l'utilisateur a saisie quelque chose
       if (this.value.trim() !== "") {
         /* S'il a saisi une valeur, on ajoute la classe has-val à l'input 
