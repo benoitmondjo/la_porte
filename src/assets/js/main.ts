@@ -44,5 +44,5 @@ form.addEventListener("submit", (event) => {
     emailInput.value = ""
     passwordInput.value = ""
 
-    form.style.backgroundColor = "#a7ff3342"
+    form.style.backgroundColor = "#6ac972e7"
 });
